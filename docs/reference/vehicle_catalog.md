@@ -6,10 +6,10 @@ ordinal to a readable name using a catalog.
 
 ## No catalog is bundled
 
-Veloryft does not redistribute a vehicle catalog. The community dataset from
-which the original copy was derived has an identified author but no declared
-reuse license, so embedding it would make a permission claim the project cannot
-support.
+Veloryft does not currently redistribute a vehicle catalog. The original copy
+was removed when the community dataset had no declared reuse license. The
+upstream author has since published the dataset under MIT, but it remains an
+optional local file in Veloryft.
 
 Without a catalog, an ordinal such as `247` is displayed as `#247`. Telemetry,
 shift-point learning, and every other HUD feature continue to work.
@@ -62,12 +62,17 @@ car still learns normally.
 The removed catalog was traced to Martin Refseth (`HDR`):
 [Forza Horizon 6 Car Ordinals](https://gist.github.com/HDR/0659d1717bc61504bf83750628963f4f).
 The author states that the identifiers were extracted from the game's vehicle
-files. The gist does not declare a reuse license, so Veloryft links to it for
-attribution but neither mirrors nor downloads it.
+files. On November 2, 2026, HDR [announced](https://gist.github.com/HDR/0659d1717bc61504bf83750628963f4f?permalink_comment_id=6454319)
+that the catalog is now under the MIT license; see the upstream
+[license.txt](https://gist.github.com/HDR/0659d1717bc61504bf83750628963f4f#file-license-txt)
+(Copyright (c) 2026 Martin Refseth).
 
-If you choose to use external data, review its terms yourself. A future catalog
-may be bundled only when it is independently produced for Veloryft or published
-under an explicit compatible license.
+Thank you to HDR for maintaining this resource and notifying the project of
+the licensing change. Veloryft does not mirror or automatically download it.
+You may obtain the JSON from the upstream source and configure it locally
+using the instructions above. The upstream license is separate from Veloryft's
+Apache-2.0 license; redistribution must preserve the MIT copyright and permission
+notice and respect any separate third-party rights in the underlying data.
 
 Vehicle manufacturer and model names are trademarks of their respective owners
 and are used here descriptively, to identify which car a telemetry packet refers

@@ -69,13 +69,24 @@ The catalog previously stored at `data/car_ordinals.json` was traced to:
 - **Author:** Martin Refseth ([HDR](https://github.com/HDR))
 - **Source:** [Forza Horizon 6 Car Ordinals](https://gist.github.com/HDR/0659d1717bc61504bf83750628963f4f)
 - **Author's description:** identifiers extracted from the game's vehicle files
-- **License:** none declared by the source
+- **License:** MIT (see the upstream [license.txt](https://gist.github.com/HDR/0659d1717bc61504bf83750628963f4f#file-license-txt))
+- **Copyright:** Copyright (c) 2026 Martin Refseth
+- **License announcement:** [November 2, 2026](https://gist.github.com/HDR/0659d1717bc61504bf83750628963f4f?permalink_comment_id=6454319)
 
-The local copy contained 638 entries and differed from the later 651-entry gist
-revision, but the overlap and repository history establish the source. Because
-the gist grants no explicit reuse license, the data was removed rather than
-relicensed by assumption. This notice records attribution and the reason it is
-not shipped; it does not claim that the external data is Apache-2.0 content.
+The local copy contained 638 entries and differed from a later 651-entry gist
+revision, but the overlap and repository history establish the source. The data
+was removed when the gist had no explicit reuse license. On November 2, 2026,
+HDR announced that the catalog is now available under the MIT license.
+
+Thank you to HDR for maintaining the catalog and directly notifying Veloryft
+of the licensing update.
+
+Veloryft still does not ship the catalog. The upstream MIT license is compatible
+with Veloryft's Apache-2.0 license, but the catalog remains separately licensed.
+Any future redistribution must preserve the applicable upstream copyright and
+MIT permission notice, including in distributed packages. Because the source
+identifies data extracted from game files, any separate rights in the underlying
+game data or third-party trademarks must also be respected.
 
 Users who independently obtain or create a compatible file can load it locally.
 Without one, Veloryft shows the raw ordinal and all telemetry features continue

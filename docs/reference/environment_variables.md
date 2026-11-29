@@ -8,7 +8,7 @@ what the application uses when they are unset.
 | Variable | Default | Effect |
 | -------- | ------- | ------ |
 | `FORZA_UDP_PORT` | `20066` | UDP port the telemetry receiver binds. Must match the game's Data Out port. |
-| `FORZA_CAR_ORDINALS` | unset | Path to a car-name catalog that overrides the copy embedded in the binary. |
+| `FORZA_CAR_ORDINALS` | unset | Path to an optional local car-name catalog. No catalog is embedded in the binary. |
 | `VELORYFT_LOG` | `info` | Minimum log level written to the log file: `error`, `warn`, `info`, or `debug`. |
 
 `APPDATA` is also read, to locate the configuration directory. It is set by

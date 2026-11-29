@@ -108,16 +108,24 @@ no click-through license page and installs those notices beside the executable.
 | [TRADEMARKS.md](../../TRADEMARKS.md) | What the name and logo do and do not permit |
 | `installer/veloryft.iss` | Ships the same license and notices with the binary |
 
-## Closed provenance review
+## Vehicle catalog provenance and licensing update
 
 The vehicle catalog was traced to Martin Refseth's public FH6 ordinal gist. The
-author states that the data was extracted from game files, but the gist declares
-no reuse license. Attribution alone cannot supply that missing permission.
+author states that the identifiers were extracted from game files. At the time
+of removal, the gist declared no reuse license, and attribution alone was not
+sufficient to establish permission.
 
-Veloryft therefore no longer embeds or redistributes that catalog. Users can
-provide their own local mapping through the documented extension point. This
-closes the repository's data-provenance blocker without making a claim about
-the external dataset's license.
+On November 2, 2026, HDR [announced the MIT license](https://gist.github.com/HDR/0659d1717bc61504bf83750628963f4f?permalink_comment_id=6454319)
+and published [license.txt](https://gist.github.com/HDR/0659d1717bc61504bf83750628963f4f#file-license-txt),
+with copyright (c) 2026 Martin Refseth. MIT is compatible with Apache-2.0; this
+update does not change the licensing decision for Veloryft itself.
+
+The catalog remains external and optional. This documentation update does not
+restore or redistribute it. Before any future bundling, preserve the upstream
+copyright and full MIT notice, record the source revision, include the notices
+in every distributed package, and review any independent third-party rights
+in the underlying game data. See [THIRD_PARTY_NOTICES.md](../../THIRD_PARTY_NOTICES.md)
+and [vehicle catalog](../reference/vehicle_catalog.md).
 
 Trademark registration remains optional. The policy asserts common-law rights
 in the name and logo; registration would strengthen them and is a separate

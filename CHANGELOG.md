@@ -9,6 +9,12 @@ version in `Cargo.toml` is the single source of truth — see
 
 ## [Unreleased]
 
+### Changed
+
+- Updated vehicle catalog documentation and third-party attribution following
+  HDR's November 2, 2026 announcement of the upstream MIT license. The optional
+  catalog remains external; no runtime or packaging behavior has changed.
+
 ## [0.2.0-beta.1] — 2026-08-02
 
 The first release prepared entirely from the public repository. It preserves
@@ -73,7 +79,7 @@ the project reproducible, reviewable, and ready for outside contributors.
 - Two tester-feedback PDFs and a screenshot of an unrelated product surface.
   They remain in git history; see the release notes.
 - The embedded vehicle-name catalog. Its source was traced to Martin Refseth's
-  public FH6 ordinal gist, which declares no reuse license. Veloryft keeps the
+  public FH6 ordinal gist, which declared no reuse license at the time. Veloryft keeps the
   local catalog extension point and displays raw ordinals when none is supplied,
   without redistributing the external data.
 
