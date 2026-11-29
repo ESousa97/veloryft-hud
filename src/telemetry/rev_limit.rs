@@ -752,10 +752,10 @@ mod tests {
         let mut e = CarRevData::new(8000.0);
         e.cut_rpm = Some(7800.0);
         e.drops = vec![0.7, 0.7, 0.7];
-        for i in 8..=62 {
+        for (i, power) in e.power.iter_mut().enumerate().take(63).skip(8) {
             let f = (i as f32 + 0.5) / 64.0;
             let d = (f - 0.625) / 0.4;
-            e.power[i] = (1000.0 * (1.0 - d * d)).max(1.0);
+            *power = (1000.0 * (1.0 - d * d)).max(1.0);
         }
         let info = compute_info(&e);
         assert!(info.limit_known);
@@ -772,8 +772,8 @@ mod tests {
         let mut e = CarRevData::new(8000.0);
         e.cut_rpm = Some(7800.0);
         e.drops = vec![0.7, 0.7, 0.7];
-        for i in 8..=62 {
-            e.power[i] = 100.0 + i as f32 * 10.0;
+        for (i, power) in e.power.iter_mut().enumerate().take(63).skip(8) {
+            *power = 100.0 + i as f32 * 10.0;
         }
         let info = compute_info(&e);
         let cut_margin = (7800.0 - 117.0) / 8000.0;
@@ -790,10 +790,10 @@ mod tests {
         // where the next gear lands, keep the recommendation at the limiter.
         let mut e = CarRevData::new(8000.0);
         e.cut_rpm = Some(7800.0);
-        for i in 8..=62 {
+        for (i, power) in e.power.iter_mut().enumerate().take(63).skip(8) {
             let f = (i as f32 + 0.5) / 64.0;
             let d = (f - 0.5) / 0.35;
-            e.power[i] = (900.0 * (1.0 - d * d)).max(1.0);
+            *power = (900.0 * (1.0 - d * d)).max(1.0);
         }
         let info = compute_info(&e);
         let cut_margin = (7800.0 - 117.0) / 8000.0;
