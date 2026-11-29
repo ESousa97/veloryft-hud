@@ -1,10 +1,10 @@
 //! Optional car names by `car_ordinal`, loaded from a user-supplied JSON file
 //! with the legacy shape `"Car Name": "247"`.
 //!
-//! Veloryft deliberately does not redistribute a catalog. The known community
-//! source has no declared reuse license, so users may provide their own file by
-//! environment variable or in one of the documented local paths. Without one,
-//! the HUD displays the ordinal and every other feature keeps working.
+//! Veloryft does not currently redistribute a catalog. The known community
+//! source is now MIT-licensed; users may provide their own file by environment
+//! variable or in one of the documented local paths. Without one, the HUD
+//! displays the ordinal and every other feature keeps working.
 
 use std::collections::HashMap;
 use std::path::{Path, PathBuf};

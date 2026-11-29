@@ -125,9 +125,10 @@ Veloryft also provides Show/Hide and Exit actions from its system-tray icon.
 ### 3. Optional vehicle names
 
 Forza Horizon 6 sends a numeric car ordinal, not a display name. Veloryft shows that
-ordinal by default because it does not redistribute an unlicensed community
-catalog. You can supply your own local mapping through `FORZA_CAR_ORDINALS`;
-see [vehicle catalog](docs/reference/vehicle_catalog.md).
+ordinal by default because no vehicle catalog is bundled. Martin Refseth
+([HDR](https://github.com/HDR)) now publishes the community catalog under the MIT
+license. You can supply a compatible local mapping through `FORZA_CAR_ORDINALS`;
+see [vehicle catalog](docs/reference/vehicle_catalog.md) for attribution and setup.
 
 ## Privacy
 
